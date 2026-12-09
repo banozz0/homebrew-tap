@@ -1,6 +1,6 @@
 cask "pilot" do
-  version "1.4.5"
-  sha256 "dffbe6550eff85320cbbf9cf77cf1fdf2d1763b8467df28f8ddaa899ff845c0f"
+  version "1.4.6"
+  sha256 "724bdfe3af1cfcf0f921b55692a8749d9f61de0b75f4411b1d3851964cf5f04c"
 
   url "https://github.com/banozz0/pilot/releases/download/v#{version}/Pilot-#{version}.dmg"
   name "Pilot"
@@ -14,7 +14,7 @@ cask "pilot" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :golden_gate
+  depends_on macos: :tahoe
 
   app "Pilot.app"
 
