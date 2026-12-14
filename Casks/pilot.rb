@@ -1,6 +1,6 @@
 cask "pilot" do
-  version "1.5.0"
-  sha256 "45433f5c37dc359b1a62952209e50dab597a49e6578862f9e560d8583479113e"
+  version "1.6.0"
+  sha256 "7a3b3e941721992196f376d3c8d475946bd3e34a372799aa986304267ad9c20e"
 
   url "https://github.com/banozz0/pilot/releases/download/v#{version}/Pilot-#{version}.dmg"
   name "Pilot"
